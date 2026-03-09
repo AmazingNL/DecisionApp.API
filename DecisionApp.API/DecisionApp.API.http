@@ -1,0 +1,6 @@
+@DecisionApp.API_HostAddress = http://localhost:5136
+
+GET {{DecisionApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
