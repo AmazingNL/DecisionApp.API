@@ -18,8 +18,8 @@ namespace DecisionApp.API.Controllers
             _logger = logger;
         }
 
-        [HttpGet(Name = "GetWeatherForecast")]
-        public IEnumerable<WeatherForecast> Get()
+        [HttpGet(Name = "UserRegistration")]
+        public IActionResult RegisterUser()
         {
             _logger.LogInformation("Fetching weather forecasts.");
             try
